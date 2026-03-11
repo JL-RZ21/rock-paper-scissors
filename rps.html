@@ -4,9 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="rps.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
     <script src="rps.js"></script>
 </head>
-<body>
-    
+<body >
+    <div class = "game">
+
+        <div class = "title">
+            <h1>Rock Paper Scissors</h1>
+        </div>
+        <div class = "selectedPlay">
+            <p id = "player"> You: </p>
+            <p id = "computer">Computer: </p>
+        </div>
+        <div class = "roundResult">
+            <p id = "roundResult"> Make Your Move </p>
+        </div>
+        <div class = "score">
+            <p id = "playerScore">Your Score:</p>
+            <p id = "computerScore">Computer Score:</p>
+        </div>
+        <div class="playButtons">
+            <button id="rBtn" value="rock">r</button>
+            <button id="pBtn" value="paper">p</button>
+            <button id="sBtn" value="scissors">s</button>
+        </div>
+
+    </div>
 </body>
 </html>

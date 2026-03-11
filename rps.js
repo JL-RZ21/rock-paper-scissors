@@ -29,14 +29,14 @@ function playRound(human, computer) {
 }
 
 function playGame() {
-    for (let i = 0; i < 5; i++) {
-        console.log(`--- Round ${i + 1} ---`);
+    //for (let i = 0; i < 5; i++) {
+        //console.log(`--- Round ${i + 1} ---`);
         const humanSelection = getHumanChoice();
         const computerSelection = getComputerChoice();
-        
+
         playRound(humanSelection, computerSelection);
         console.log(`Score: Me ${humanScore} - Computer ${computerScore}`);
-    }
+    //}
 
     if (humanScore > computerScore) {
         console.log("GAME OVER: You are the  winner!");
